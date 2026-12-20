@@ -1,6 +1,6 @@
-# Styling Assets
+# HardHatz Design Vault
 
-A static, searchable design gallery for agency work. No build step required. Includes 533 locally stored HTML/CSS/Tailwind samples organized under assets/ by category, with original source links and preserved MIT notices in licenses/.
+The HardHatz Web Design reusable design asset library, branded with the original amber and charcoal HardHatz logo. No build step required. Includes 533 locally stored HTML/CSS/Tailwind samples organized under assets/ by category, with original source links and preserved MIT notices in licenses/.
 
 ## Run locally
 
@@ -25,6 +25,7 @@ Other libraries previously discussed are linked under Source libraries, not mirr
 ## Files
 
 - index.html, style.css, app.js — gallery UI
+- assets/brand/hardhatz-logo.png — original transparent HardHatz Web Design logo
 - assets/catalog.json — searchable metadata
 - assets/<category>/ — individual HTML snippets
 - vendor/ — HyperUI stylesheet (source code remains attributable to HyperUI)
