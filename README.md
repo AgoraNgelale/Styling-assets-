@@ -8,7 +8,7 @@ Design Vault brings website sections, UI components, backgrounds, animations, an
 
 ## Features
 
-- **533 reusable assets** stored in the repository and organized into 16 categories.
+- **646 reusable assets (113 newly curated + 533 legacy)** stored in the repository and organized into 16 categories.
 - Live, isolated HTML/CSS and Tailwind component previews.
 - Search by asset name, category, creator, or technology.
 - Filter by source library and technology, or sort alphabetically.
@@ -32,7 +32,11 @@ The interface itself incorporates assets from the vault:
 
 The original transparent brand logo is available at [assets/brand/hardhatz-logo.png](assets/brand/hardhatz-logo.png).
 
-## Asset collections
+## Curated collection
+
+113 selected free assets from BootForm (25), Meraki UI (24), Tailark (26), AstroWind (16), Magic UI (10), and Flowbite (12). Original source and MIT notices are stored in `assets/curated/` and `licenses/`. Website-ready HTML examples have sandboxed previews. Framework source entries have a direct link to the official visual gallery, rather than presenting an inaccurate HTML approximation. Framework components may require upstream packages and supporting source; companion Tailark hero headers are included where applicable. Select Legacy assets for the old collection. CodeStitch, Preline, Aceternity UI and Cruip are linked rather than mirrored because access or redistribution terms differ.
+
+## Legacy asset collections
 
 | Collection | Assets | Origin |
 | --- | ---: | --- |
@@ -41,7 +45,7 @@ The original transparent brand logo is available at [assets/brand/hardhatz-logo.
 | [Mamba UI](https://mambaui.com/components) | 5 | Hero sections adapted to plain Tailwind markup |
 | [WebGradients](https://webgradients.com/) | 180 | CSS gradient backgrounds |
 | [PatternCraft](https://patterncraft.store/) | 253 | Background designs adapted to CSS |
-| **Total** | **533** | |
+| **Legacy total** | **533** | |
 
 ### Categories
 
