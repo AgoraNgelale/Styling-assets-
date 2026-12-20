@@ -10,7 +10,7 @@ cd Styling-assets-
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000. The gallery requires HTTP (not file://). It is also ready for GitHub Pages: in Settings → Pages select Deploy from a branch, main, / (root). The gallery does not require an account or backend. Favorites and theme are stored in your browser.
+Open http://localhost:8000. The gallery requires HTTP (not file://). For GitHub Pages, set Settings → Pages → Build and deployment → Source to GitHub Actions. The `Deploy Styling Assets to GitHub Pages` workflow automatically validates and publishes every push to `main`. You can also run it manually from the Actions tab. The expected site URL is https://agorangelale.github.io/Styling-assets-/. The gallery does not require an account or backend. Favorites and theme are stored in your browser.
 
 ## Included collections
 
